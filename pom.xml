@@ -56,6 +56,7 @@
         <jgitflow.maven.developBranchName>main</jgitflow.maven.developBranchName>
     </properties>
 
+    <!-- Modules comprising the material bounded context. -->
     <modules>
         <module>material-command</module>
         <module>material-domain</module>
