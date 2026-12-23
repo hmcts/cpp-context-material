@@ -11,7 +11,7 @@
 | Component         | Value                                                                |
 |-------------------|----------------------------------------------------------------------|
 | Build tool        | Maven (multi-module reactor; root `pom.xml`, `material-parent`)       |
-| Language          | Java 17 (CI demand `centos8-j17`)                                     |
+| Language          | Java 17 (CI demand `ubuntu-j17`)                                     |
 | Framework         | CPP `service-parent-pom:17.103.x` (JEE/CDI-style)                     |
 | Packaging         | WAR (`material-service`) → WildFly via Docker; `material-azure-functions` as a separate Azure Functions jar |
 | Annotations       | `@ServiceComponent`, `@Handles`, `@ApplicationScoped`                 |
